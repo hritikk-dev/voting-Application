@@ -1,0 +1,6 @@
+// folder ko .gitignore me add krne ke liye folder name fir uske badh / dena hota hai
+
+node_modules/
+.env
+planning
+temp_data.json
